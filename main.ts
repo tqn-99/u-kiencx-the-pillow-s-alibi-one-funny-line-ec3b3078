@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I wasn't trapping you, Greg; I was negotiating — your boss got you at 9:17, I got Sundays off and my good pillowcase back from the dryer.";
+  "Call it theft if you want — you stole my Sundays for laundry, so I stole your Monday till 9:17 and left a receipt: your own drool.";
 
 if (line.length < 1 || line.length > 160) {
   throw new Error(`entry line must be 1-160 characters, got ${line.length}`);
